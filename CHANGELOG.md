@@ -2362,3 +2362,29 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Ennismore (Hoxton/Gleneagles)** — https://careers.ennismore.com/
 - Rooms Intern
+
+## 2026-12-01 03:35 UTC
+
+**Belmond (LVMH)** — https://careers.belmond.com/jobs
+- Warehouse Data Entry Intern | Stagione 2027 | Timeo & Villa Sant'Andrea
+- Finance Intern | Season 2027 | Villa Sant'Andrea, a Belmond Hotel
+- Front Desk Intern | Season 2027 | Villa Sant'Andrea, a Belmond Hotel
+
+**Mandarin Oriental** — https://careers.mandarinoriental.com/
+- Executive Office Intern
+- Restaurants, Bars & Experiences Intern
+
+**Ennismore (Hoxton/Gleneagles)** — https://careers.ennismore.com/
+- Food & Beverage Intern (M/F/NB)
+- Front Office Intern (M/F/NB)
+
+**Tory Burch** — https://toryburch.wd1.myworkdayjobs.com/en-US/toryburchcareers
+- Orlando, FL - International
+
+**Sonder** — https://www.sonder.com/careers
+- Internet
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BOTTEGA VENETA Retail Training Intern
+- BALENCIAGA Spring 2027 Financial Analyst Intern | NYC
+- GINORI 1735 - Order Management & Logistics Intern

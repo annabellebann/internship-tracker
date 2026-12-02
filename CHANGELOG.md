@@ -2388,3 +2388,20 @@ Every time the daily check finds new "intern"-related text on a company's career
 - BOTTEGA VENETA Retail Training Intern
 - BALENCIAGA Spring 2027 Financial Analyst Intern | NYC
 - GINORI 1735 - Order Management & Logistics Intern
+
+## 2026-12-02 11:37 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Sales Intern
+- We are expanding our team: As a Sales Intern at Four Seasons Hotel Milan, you will support the Sales Department with administrative tasks and data management. Ideal for candidates with a passion for guest service, strong interpersonal skills, and proficiency in Italian and English.
+
+**Mastercard** — https://careers.mastercard.com/us/en/student-opportunities
+- What's the difference between a Mastercard internship and Launch?
+- Internship: A short‑term experience during university
+- The typical career path is internship to Launch to full-time role.
+- If I intern at Mastercard, do I automatically get a Launch offer?
+- Not automatically, but high-performing interns are strongly considered for return offers into Launch (or other full-time roles). The intern-to-Launch pathway is one of our most common hiring routes for early talent.
+- Can I apply to Launch without having interned at Mastercard?
+- Absolutely. We encourage candidates to apply to our internships or our Launch program.
+- How does Mastercard's in-office work policy apply to interns and Launchers?
+- Will Mastercard sponsor me as an international student?

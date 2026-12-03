@@ -2405,3 +2405,13 @@ Every time the daily check finds new "intern"-related text on a company's career
 - Absolutely. We encourage candidates to apply to our internships or our Launch program.
 - How does Mastercard's in-office work policy apply to interns and Launchers?
 - Will Mastercard sponsor me as an international student?
+
+## 2026-12-03 15:39 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- GUCCI Global Store Design Intern
+- BALENCIAGA Store Planning Intern
+- BOTTEGA VENETA EMEA Wholesale Analysis Intern

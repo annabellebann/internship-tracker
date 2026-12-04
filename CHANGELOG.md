@@ -2415,3 +2415,29 @@ Every time the daily check finds new "intern"-related text on a company's career
 - GUCCI Global Store Design Intern
 - BALENCIAGA Store Planning Intern
 - BOTTEGA VENETA EMEA Wholesale Analysis Intern
+
+## 2026-12-04 21:25 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Sales Intern
+- We are expanding our team: As a Sales Intern at Four Seasons Hotel Milan, you will support the Sales Department with administrative tasks and data management. Ideal for candidates with a passion for guest service, strong interpersonal skills, and proficiency in Italian and English.
+
+**Mandarin Oriental** — https://careers.mandarinoriental.com/
+- Intern, Inventory Management
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BALENCIAGA - Events Intern - March 2027 (F/M)
+- BALENCIAGA - Assistant Packaging Intern - March 2027 (F/M)
+
+**Estee Lauder Companies (Clinique, MAC, Jo Malone, Le Labo)** — https://www.elcompanies.com/en/careers/students/internships
+- Home Careers Students Internships
+- Internships
+- The Estée Lauder Companies provides a multitude of internship opportunities for students at various levels of their education.
+- Applications for the 2027 Graduate/MBA Lauder Summer Internship are now open.
+- Applications for the 2027 Lauder Undergraduate Internship Program are now closed.
+- Internship Opportunities
+- The Estée Lauder Companies provides a multitude of internship opportunities for students at various levels of their education. These include:
+- Lauder Summer Internship Program (Undergrad)
+- Lauder Summer Internship Program (Masters/MBA)
+- Internships are offered in the following areas:
+- We are known as a learning organization, with internships and full-time opportunities for globally-minded student leaders

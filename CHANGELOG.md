@@ -2441,3 +2441,8 @@ Every time the daily check finds new "intern"-related text on a company's career
 - Lauder Summer Internship Program (Masters/MBA)
 - Internships are offered in the following areas:
 - We are known as a learning organization, with internships and full-time opportunities for globally-minded student leaders
+
+## 2026-12-05 21:10 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern

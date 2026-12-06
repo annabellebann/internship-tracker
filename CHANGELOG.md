@@ -2446,3 +2446,9 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Four Seasons** — https://careers.fourseasons.com/us/en/internships
 - Intern
+
+## 2026-12-06 21:08 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Sales Intern
+- We are expanding our team: As a Sales Intern at Four Seasons Hotel Milan, you will support the Sales Department with administrative tasks and data management. Ideal for candidates with a passion for guest service, strong interpersonal skills, and proficiency in Italian and English.

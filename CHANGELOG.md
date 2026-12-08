@@ -2460,3 +2460,12 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BOUCHERON - Stage Assistant(e) PCRM International(e)
+
+## 2026-12-08 23:58 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Kitchen Intern - Four Seasons Resort Mallorca at Formentor (Season 2027)
+- Public Relations & Social Media Intern - San Domenico Palace Taormina
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BOTTEGA VENETA Architecture & Preservation Intern

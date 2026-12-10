@@ -2469,3 +2469,8 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BOTTEGA VENETA Architecture & Preservation Intern
+
+## 2026-12-10 03:59 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- General Maintenance Intern

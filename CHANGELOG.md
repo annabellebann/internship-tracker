@@ -2474,3 +2474,14 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Four Seasons** — https://careers.fourseasons.com/us/en/internships
 - General Maintenance Intern
+
+## 2026-12-12 06:24 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BALENCIAGA Sales & Client Advisor (Keyholder) | International Market Place
+- BOTTEGA VENETA Image Project Management Intern
+- BALENCIAGA - E-Commerce Content Production Intern - Mars 2027 (F/H)
+- BOUCHERON - Talent Development Intern F/H/X

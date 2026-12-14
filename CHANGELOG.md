@@ -2485,3 +2485,8 @@ Every time the daily check finds new "intern"-related text on a company's career
 - BOTTEGA VENETA Image Project Management Intern
 - BALENCIAGA - E-Commerce Content Production Intern - Mars 2027 (F/H)
 - BOUCHERON - Talent Development Intern F/H/X
+
+## 2026-12-14 04:11 UTC
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BOTTEGA VENETA - Retail Training Intern

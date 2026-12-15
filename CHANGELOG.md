@@ -2490,3 +2490,12 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BOTTEGA VENETA - Retail Training Intern
+
+## 2026-12-15 10:36 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Public Relations & Social Media Intern - San Domenico Palace Taormina
+- 房务部实习生 Rooms Intern
+
+**Sonder** — https://www.sonder.com/careers
+- Internet

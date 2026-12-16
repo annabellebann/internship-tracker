@@ -2508,3 +2508,9 @@ Every time the daily check finds new "intern"-related text on a company's career
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - KERING EYEWEAR International Key Accounts Sales Specialist
 - BOUCHERON - Talent Development Intern - march 2027 F/H/X
+
+## 2026-12-16 21:35 UTC
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BALENCIAGA - MRTW Development intern – Mars 2027 (H/F)
+- GUCCI Human Resources Intern

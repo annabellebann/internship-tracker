@@ -2514,3 +2514,8 @@ Every time the daily check finds new "intern"-related text on a company's career
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BALENCIAGA - MRTW Development intern – Mars 2027 (H/F)
 - GUCCI Human Resources Intern
+
+## 2026-12-17 18:18 UTC
+
+**Sonder** — https://www.sonder.com/careers
+- Internet

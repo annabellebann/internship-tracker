@@ -2519,3 +2519,16 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Sonder** — https://www.sonder.com/careers
 - Internet
+
+## 2026-12-18 18:03 UTC
+
+**Belmond (LVMH)** — https://careers.belmond.com/jobs
+- Internship
+
+**St. Regis (Marriott)** — https://careers.marriott.com/brands/st-regis/
+- “People Notice When You Genuinely Care”: An Intern’s Path to a Brand-New Role
+- He started at the front desk, asked for an internship that didn’t exist yet, and left it with a job offer for a role nobody had held before. Marlowe Curalli shares how he got there.
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- KERING Leadership Development Intern (stage)
+- BALENCIAGA - RTW Development intern - March 2027

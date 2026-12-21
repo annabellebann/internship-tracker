@@ -2553,3 +2553,11 @@ Every time the daily check finds new "intern"-related text on a company's career
 - Lauder Summer Internship Program (Masters/MBA)
 - Internships are offered in the following areas:
 - We are known as a learning organization, with internships and full-time opportunities for globally-minded student leaders
+
+## 2026-12-21 21:31 UTC
+
+**Mandarin Oriental** — https://careers.mandarinoriental.com/
+- Mandarin Oriental opens its first hotel in the United States in San Francisco, marking an important step in the Group’s international expansion.
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- BALENCIAGA - Supply and Distribution Planner RTW Intern - March 2027 (F/M)

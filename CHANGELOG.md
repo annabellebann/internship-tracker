@@ -2561,3 +2561,10 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BALENCIAGA - Supply and Distribution Planner RTW Intern - March 2027 (F/M)
+
+## 2026-12-22 19:53 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern – F&B Service (Season 2027)
+- Intern – Culinary (Season 2027)
+- Culinary Intern

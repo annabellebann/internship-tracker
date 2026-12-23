@@ -2568,3 +2568,18 @@ Every time the daily check finds new "intern"-related text on a company's career
 - Intern – F&B Service (Season 2027)
 - Intern – Culinary (Season 2027)
 - Culinary Intern
+
+## 2026-12-23 19:31 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Food and Beverage Intern
+- Rooms Intern
+
+**Travelers** — https://careers.travelers.com/emerging-talent/
+- Life at Travelers Podcast Episode 13 – Intern to Full-Time Employee
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- DODO Direct Procurement Internship
+- DODO Supply Chain Internship
+- DODO E-Commerce Internship
+- DODO Collection Merchandising Internship

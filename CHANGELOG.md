@@ -2583,3 +2583,12 @@ Every time the daily check finds new "intern"-related text on a company's career
 - DODO Supply Chain Internship
 - DODO E-Commerce Internship
 - DODO Collection Merchandising Internship
+
+## 2026-12-24 19:26 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern – Culinary (Season 2027)
+- Culinary Intern
+
+**Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
+- KERING Talent Management and Analytics Intern (stage)

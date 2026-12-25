@@ -2592,3 +2592,9 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - KERING Talent Management and Analytics Intern (stage)
+
+## 2026-12-25 19:21 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Food and Beverage Intern
+- Rooms Intern

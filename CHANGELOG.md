@@ -2608,3 +2608,9 @@ Every time the daily check finds new "intern"-related text on a company's career
 - Have the opportunity to apply and interview for return internships and full-time positions with Travelers.
 - From internships to leadership development programs to ongoing training, learning and growth are yours for the taking. Where you start at Travelers is just the beginning.
 - Life at Travelers Podcast Episode 13 – Intern to Full-Time Employee
+
+## 2026-12-28 23:15 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Intern – Culinary (Season 2027)
+- Culinary Intern

@@ -2614,3 +2614,15 @@ Every time the daily check finds new "intern"-related text on a company's career
 **Four Seasons** — https://careers.fourseasons.com/us/en/internships
 - Intern – Culinary (Season 2027)
 - Culinary Intern
+
+## 2026-12-29 20:42 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- Food and Beverage Intern
+- Rooms Intern
+
+**Ennismore (Hoxton/Gleneagles)** — https://careers.ennismore.com/
+- Finance Intern – The Hoxton, Amsterdam
+
+**Sonder** — https://www.sonder.com/careers
+- Internet

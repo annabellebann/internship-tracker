@@ -2652,3 +2652,11 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **Kering (Gucci, YSL, Bottega Veneta, Balenciaga)** — https://www.kering.com/en/talent/
 - BOUCHERON PR Intern
+
+## 2027-01-01 20:44 UTC
+
+**Ritz-Carlton (Marriott)** — https://careers.marriott.com/brands/the-ritz-carlton/
+- © 1996 - 2027 Marriott International, Inc. All rights reserved. Marriott proprietary information
+
+**St. Regis (Marriott)** — https://careers.marriott.com/brands/st-regis/
+- © 1996 - 2027 Marriott International, Inc. All rights reserved. Marriott proprietary information

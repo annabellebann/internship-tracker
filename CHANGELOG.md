@@ -2660,3 +2660,8 @@ Every time the daily check finds new "intern"-related text on a company's career
 
 **St. Regis (Marriott)** — https://careers.marriott.com/brands/st-regis/
 - © 1996 - 2027 Marriott International, Inc. All rights reserved. Marriott proprietary information
+
+## 2027-01-02 18:55 UTC
+
+**Four Seasons** — https://careers.fourseasons.com/us/en/internships
+- F&B Service Intern - Four Seasons Resort Mallorca at Formentor (Season 2027)
